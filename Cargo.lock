@@ -544,7 +544,7 @@ dependencies = [
 
 [[package]]
 name = "dsp-spectral"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "dsp-core",
  "libm",
@@ -1101,7 +1101,7 @@ dependencies = [
 
 [[package]]
 name = "mp4-core"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "thiserror",
 ]
