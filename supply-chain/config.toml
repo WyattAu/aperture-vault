@@ -713,6 +713,10 @@ criteria = "safe-to-run"
 version = "0.5.3"
 criteria = "safe-to-deploy"
 
+[[exemptions.shutdown-kit]]
+version = "0.3.3"
+criteria = "safe-to-deploy"
+
 [[exemptions.zune-jpeg]]
 version = "0.5.15"
 criteria = "safe-to-deploy"
