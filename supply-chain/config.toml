@@ -21,10 +21,6 @@ criteria = "safe-to-deploy"
 version = "0.1.6"
 criteria = "safe-to-deploy"
 
-[[exemptions.arbitrary]]
-version = "1.5.0"
-criteria = "safe-to-run"
-
 [[exemptions.argon2]]
 version = "0.6.0"
 criteria = "safe-to-deploy"
@@ -152,10 +148,6 @@ criteria = "safe-to-deploy"
 [[exemptions.curve25519-dalek-derive]]
 version = "0.1.1"
 criteria = "safe-to-deploy"
-
-[[exemptions.derive_arbitrary]]
-version = "1.5.0"
-criteria = "safe-to-run"
 
 [[exemptions.digest]]
 version = "0.10.7"
@@ -533,6 +525,10 @@ criteria = "safe-to-deploy"
 version = "0.10.9"
 criteria = "safe-to-deploy"
 
+[[exemptions.shutdown-kit]]
+version = "0.3.3"
+criteria = "safe-to-deploy"
+
 [[exemptions.signal-hook-registry]]
 version = "1.4.8"
 criteria = "safe-to-deploy"
@@ -625,6 +621,14 @@ criteria = "safe-to-deploy"
 version = "0.3.3"
 criteria = "safe-to-deploy"
 
+[[exemptions.tracing]]
+version = "0.1.44"
+criteria = "safe-to-deploy"
+
+[[exemptions.tracing-attributes]]
+version = "0.1.31"
+criteria = "safe-to-deploy"
+
 [[exemptions.typenum]]
 version = "1.20.1"
 criteria = "safe-to-deploy"
@@ -711,10 +715,6 @@ criteria = "safe-to-run"
 
 [[exemptions.zune-core]]
 version = "0.5.3"
-criteria = "safe-to-deploy"
-
-[[exemptions.shutdown-kit]]
-version = "0.3.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.zune-jpeg]]
