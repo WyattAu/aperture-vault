@@ -1,8 +1,8 @@
-# Bespoke CI: this workspace's crates reference estate siblings by relative
-# path (crates/probe -> ../../../mp4-core), so the shared rust-kit reusable
-# workflow — which checks out one repository — cannot resolve them. This
-# workflow checks out the sibling one level above the repository, the same
-# shape a local clone has, then runs the same gates.
+# CI-CORE C1: all gates come from the shared kit. The workspace's crates
+# reference estate siblings by relative path (crates/probe -> ../../../mp4-core,
+# crates/pipeline -> ../../../dsp-spectral); the kit's estate-siblings input
+# clones them one level above the workspace, exactly where they resolve.
+# (Before 2026-12-13 this was a bespoke workflow: zero cache, curl-piped rustup.)
 
 name: CI
 
@@ -22,64 +22,7 @@ permissions:
 
 jobs:
   quality:
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-
-      - name: checkout the mp4-core sibling
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with:
-          repository: WyattAu/mp4-core
-          ref: main
-          path: mp4-core-sibling
-          persist-credentials: false
-          # mp4-core is private; the job token cannot see it. ESTATE_TOKEN (a
-          # PAT with read access to the estate) turns this green. Until the
-          # secret exists, this step fails — honestly, rather than the whole
-          # gate passing while silently skipping the sibling.
-          token: ${{ secrets.ESTATE_TOKEN || github.token }}
-
-      - name: checkout the dsp-spectral sibling
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with:
-          repository: WyattAu/dsp-spectral
-          ref: main
-          path: dsp-spectral-sibling
-          persist-credentials: false
-          token: ${{ secrets.ESTATE_TOKEN || github.token }}
-
-      - name: place the siblings where the path dependencies resolve
-        run: |
-          # crates/probe -> ../../../mp4-core and crates/pipeline ->
-          # ../../../dsp-spectral resolve one level above this repository;
-          # actions/checkout cannot write there, so the checked-out
-          # siblings are symlinked into place.
-          ln -s "$GITHUB_WORKSPACE/mp4-core-sibling" "$(dirname "$GITHUB_WORKSPACE")/mp4-core"
-          ln -s "$GITHUB_WORKSPACE/dsp-spectral-sibling" "$(dirname "$GITHUB_WORKSPACE")/dsp-spectral"
-          ls -la "$(dirname "$GITHUB_WORKSPACE")"
-
-      # CI-CORE C4: pinned toolchain action + shared cache (was curl-piped
-      # rustup and no cache: the audit's worst zero-cache case).
-      - name: install the toolchain
-        uses: dtolnay/rust-toolchain@89b12181fb390509a0842a86cc55eeb8eb928c1d # stable
-
-      - name: cache
-        uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2
-
-      - name: fmt
-        run: cargo fmt --check
-
-      - name: clippy
-        run: cargo clippy --workspace --all-targets --all-features -- -D warnings
-
-      - name: test
-        run: cargo test --workspace --all-features
-
-      - name: feature gates
-        run: |
-          curl --proto '=https' --tlsv1.2 --retry 10 --retry-connrefused \
-            --location --silent --show-error --fail \
-            https://raw.githubusercontent.com/WyattAu/engineering-standards/main/scripts/check-features.py \
-            -o check-features.py
-          python3 check-features.py --cwd .
+    uses: WyattAu/engineering-standards/.github/workflows/rust-kit.yml@kit-v1
+    with:
+      estate-siblings: mp4-core dsp-spectral
+    secrets: inherit
