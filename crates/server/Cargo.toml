@@ -16,7 +16,7 @@ aperture-pipeline = { version = "0.1", path = "../pipeline" }
 axum = { version = "0.8", default-features = false, features = ["http1", "json", "tokio", "query", "macros", "multipart"] }
 shutdown-kit = "0.3"  # estate graceful shutdown (sigint+sigterm)
 serde = { version = "1", features = ["derive"] }
-base64 = "0.22"
+base64 = "0.23"
 crc32fast = "1"
 chrono = { version = "0.4", default-features = false, features = ["clock"] }
 serde_json = "1"
