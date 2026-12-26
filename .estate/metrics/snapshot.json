@@ -1,8 +1,140 @@
 {
   "data": {
-    "collected_at": "2026-12-26T20:11:55Z",
-    "commit": "d1b9dc5",
+    "collected_at": "2026-12-26T21:28:19Z",
+    "commit": "6995872",
     "families": {
+      "bench": {
+        "data": {
+          "benches": [
+            {
+              "mean_ms": 0.0022549355818046166,
+              "name": "cas-get.1kib",
+              "p50_ms": 0.0022544308390022674,
+              "p90_ms": 0.002278764266817838,
+              "p95_ms": 0.0023001783824640964,
+              "p999_ms": 0.0023236703919663104,
+              "p99_ms": 0.0023109708454810496,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.06919383518772201,
+              "name": "cas-get.1mib",
+              "p50_ms": 0.0676098380952381,
+              "p90_ms": 0.07604636803652967,
+              "p95_ms": 0.07775492457912457,
+              "p999_ms": 0.08009675555555557,
+              "p99_ms": 0.07994536280701754,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.006035633293605407,
+              "name": "cas-get.64kib",
+              "p50_ms": 0.005936607142857143,
+              "p90_ms": 0.006304133138969874,
+              "p95_ms": 0.006448142616642616,
+              "p999_ms": 0.006523531961697722,
+              "p99_ms": 0.006509531426011264,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.0008726669813046949,
+              "name": "cas-hash.1kib",
+              "p50_ms": 0.0008716198838606327,
+              "p90_ms": 0.0008759479001468429,
+              "p95_ms": 0.0008791847016419704,
+              "p999_ms": 0.0008992277871907828,
+              "p99_ms": 0.000881688986784141,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.2670029660221069,
+              "name": "cas-hash.1mib",
+              "p50_ms": 0.26577930555555557,
+              "p90_ms": 0.2723559402173913,
+              "p95_ms": 0.27414503611111113,
+              "p999_ms": 0.2774305287356322,
+              "p99_ms": 0.27645585294117647,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.01851783742825828,
+              "name": "cas-hash.64kib",
+              "p50_ms": 0.018460298353909464,
+              "p90_ms": 0.018750665432098766,
+              "p95_ms": 0.018815767806267807,
+              "p999_ms": 0.019262807407407406,
+              "p99_ms": 0.01918422145061728,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.030423455040253736,
+              "name": "cas-put.1kib",
+              "p50_ms": 0.030161974137931036,
+              "p90_ms": 0.03205104875148633,
+              "p95_ms": 0.03370466206896552,
+              "p999_ms": 0.03445658694846126,
+              "p99_ms": 0.03432829286726499,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.5436618449697613,
+              "name": "cas-put.1mib",
+              "p50_ms": 0.5288453671875,
+              "p90_ms": 0.5792294166666666,
+              "p95_ms": 0.5952169897959183,
+              "p999_ms": 0.663611,
+              "p99_ms": 0.624918,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.06006381701116524,
+              "name": "cas-put.64kib",
+              "p50_ms": 0.05978602806122449,
+              "p90_ms": 0.061641935606060606,
+              "p95_ms": 0.06354553583333333,
+              "p999_ms": 0.073062625,
+              "p99_ms": 0.06885570833333333,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.005740765037807794,
+              "name": "cas-verify.1kib",
+              "p50_ms": 0.0057357568774815655,
+              "p90_ms": 0.005799473255813953,
+              "p95_ms": 0.005809519725913621,
+              "p999_ms": 0.005943564129668781,
+              "p99_ms": 0.0058394312374389894,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.349688460017263,
+              "name": "cas-verify.1mib",
+              "p50_ms": 0.3471478020833333,
+              "p90_ms": 0.37183363076923076,
+              "p95_ms": 0.3821944888888889,
+              "p999_ms": 0.39083701851851854,
+              "p99_ms": 0.38754920000000004,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.023378195986759647,
+              "name": "cas-verify.64kib",
+              "p50_ms": 0.023323885509838996,
+              "p90_ms": 0.02362299595551062,
+              "p95_ms": 0.023686837209302324,
+              "p999_ms": 0.024670035778175312,
+              "p99_ms": 0.024265244068592907,
+              "samples": 100
+            }
+          ],
+          "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.bench",
+        "updated_at": "2026-12-26T21:28:16Z",
+        "ver": 1
+      },
       "cargo": {
         "data": {
           "crate": "aperture-vault",
@@ -14,18 +146,18 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-26T20:11:51Z",
+        "updated_at": "2026-12-26T21:28:12Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-26T13:07:24Z",
+            "at": "2026-12-26T20:14:34Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.455,
+          "pass_rate": 0.441,
           "repo": "WyattAu/aperture-vault",
-          "runs_completed": 33,
+          "runs_completed": 34,
           "runs_success": 15,
           "source": "https://github.com/WyattAu/aperture-vault/actions",
           "status": "ok",
@@ -33,7 +165,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-26T20:11:52Z",
+        "updated_at": "2026-12-26T21:28:14Z",
         "ver": 1
       },
       "code": {
@@ -50,7 +182,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-26T20:11:54Z",
+        "updated_at": "2026-12-26T21:28:15Z",
         "ver": 1
       },
       "competitors": {
@@ -74,7 +206,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-26T20:11:55Z",
+        "updated_at": "2026-12-26T21:28:16Z",
         "ver": 1
       },
       "docs": {
@@ -88,12 +220,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-26T20:11:55Z",
+        "updated_at": "2026-12-26T21:28:16Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 79,
+          "commits_90d": 80,
           "contributors": 2,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -102,7 +234,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-26T20:11:55Z",
+        "updated_at": "2026-12-26T21:28:16Z",
         "ver": 1
       },
       "graph": {
@@ -157,7 +289,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-26T20:11:55Z",
+        "updated_at": "2026-12-26T21:28:16Z",
         "ver": 1
       },
       "platform": {
@@ -176,7 +308,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-26T20:11:54Z",
+        "updated_at": "2026-12-26T21:28:15Z",
         "ver": 1
       },
       "security": {
@@ -259,35 +391,71 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-26T20:11:54Z",
+        "updated_at": "2026-12-26T21:28:15Z",
         "ver": 1
       },
       "size": {
         "data": {
+          "artifacts": 3,
           "dir": "/home/wyatt/dev/src/github.com/WyattAu/aperture-vault/target/release",
-          "status": "not-built"
+          "largest_bytes": 0,
+          "largest_name": "",
+          "source": "artifact stat (existing build output)",
+          "status": "ok",
+          "total_bytes": 0
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-26T20:11:55Z",
+        "updated_at": "2026-12-26T21:28:16Z",
         "ver": 1
       }
     },
-    "history": {},
+    "history": {
+      "ci.pass_rate.30d": [
+        {
+          "ts": "2026-12-26T13:03:49Z",
+          "value": 0.469
+        },
+        {
+          "ts": "2026-12-26T20:11:55Z",
+          "value": 0.455
+        }
+      ],
+      "ci.runs_completed.30d": [
+        {
+          "ts": "2026-12-26T13:03:49Z",
+          "value": 32.0
+        },
+        {
+          "ts": "2026-12-26T20:11:55Z",
+          "value": 33.0
+        }
+      ],
+      "security.advisories.open": [
+        {
+          "ts": "2026-12-26T13:03:49Z",
+          "value": 14.0
+        },
+        {
+          "ts": "2026-12-26T20:11:55Z",
+          "value": 14.0
+        }
+      ]
+    },
     "metrics": [
       {
         "label": "measured",
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/aperture-vault/actions",
         "unit": "ratio",
-        "value": 0.455
+        "value": 0.441
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/aperture-vault/actions",
         "unit": "count",
-        "value": 33
+        "value": 34
       },
       {
         "label": "measured",
@@ -295,6 +463,258 @@
         "source": "cargo audit",
         "unit": "count",
         "value": 14
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.1kib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0022544308390022674
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.1kib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0023001783824640964
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.1kib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0023109708454810496
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.1mib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0676098380952381
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.1mib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.07775492457912457
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.1mib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.07994536280701754
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.64kib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.005936607142857143
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.64kib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.006448142616642616
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.64kib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.006509531426011264
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.1kib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0008716198838606327
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.1kib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0008791847016419704
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.1kib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.000881688986784141
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.1mib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.26577930555555557
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.1mib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.27414503611111113
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.1mib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.27645585294117647
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.64kib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.018460298353909464
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.64kib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.018815767806267807
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.64kib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.01918422145061728
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.1kib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.030161974137931036
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.1kib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.03370466206896552
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.1kib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.03432829286726499
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.1mib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.5288453671875
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.1mib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.5952169897959183
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.1mib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.624918
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.64kib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.05978602806122449
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.64kib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.06354553583333333
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.64kib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.06885570833333333
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.1kib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0057357568774815655
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.1kib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.005809519725913621
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.1kib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0058394312374389894
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.1mib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.3471478020833333
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.1mib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.3821944888888889
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.1mib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.38754920000000004
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.64kib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.023323885509838996
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.64kib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.023686837209302324
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.64kib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.024265244068592907
       }
     ],
     "repo": "aperture-vault",
@@ -302,6 +722,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-26T20:11:55Z",
+  "updated_at": "2026-12-26T21:28:19Z",
   "ver": 1
 }
