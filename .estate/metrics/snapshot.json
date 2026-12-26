@@ -1,0 +1,307 @@
+{
+  "data": {
+    "collected_at": "2026-12-26T13:03:49Z",
+    "commit": "5ad2a4a",
+    "families": {
+      "cargo": {
+        "data": {
+          "crate": "aperture-vault",
+          "error": "crates.io: https://crates.io/api/v1/crates/aperture-vault: status code 404",
+          "source": "https://crates.io/crates/aperture-vault",
+          "status": "error",
+          "version_local": "",
+          "workspace_crates": 1
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.cargo",
+        "updated_at": "2026-12-26T13:03:42Z",
+        "ver": 1
+      },
+      "ci": {
+        "data": {
+          "last_failure": {
+            "at": "2026-12-21T23:09:39Z",
+            "workflow": "CI"
+          },
+          "pass_rate": 0.469,
+          "repo": "WyattAu/aperture-vault",
+          "runs_completed": 32,
+          "runs_success": 15,
+          "source": "https://github.com/WyattAu/aperture-vault/actions",
+          "status": "ok",
+          "window_days": 30
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.ci",
+        "updated_at": "2026-12-26T13:03:44Z",
+        "ver": 1
+      },
+      "code": {
+        "data": {
+          "edition": "2021",
+          "features": 0,
+          "files": 34,
+          "lines": 10128,
+          "msrv": "1.85",
+          "source": "source scan + Cargo.toml",
+          "status": "ok",
+          "unsafe_blocks": 1,
+          "unwrap_expect": 385
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.code",
+        "updated_at": "2026-12-26T13:03:48Z",
+        "ver": 1
+      },
+      "competitors": {
+        "data": {
+          "rows": [
+            {
+              "crate": "aperture-vault",
+              "direct_deps": 0,
+              "error": "https://crates.io/api/v1/crates/aperture-vault: https://crates.io/api/v1/crates/aperture-vault: status code 404",
+              "github": "WyattAu/aperture-vault",
+              "license": "Apache-2.0",
+              "no_std_support": false,
+              "open_issues": 2,
+              "stars": 0,
+              "wasm_support": false
+            }
+          ],
+          "set": [],
+          "source": "crates.io API + GitHub API + raw manifests",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.competitors",
+        "updated_at": "2026-12-26T13:03:49Z",
+        "ver": 1
+      },
+      "docs": {
+        "data": {
+          "by_kind": {},
+          "by_status": {},
+          "registered": 0,
+          "source": "front matter scan (doc-format v1)",
+          "status": "ok",
+          "unregistered": 17
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.docs",
+        "updated_at": "2026-12-26T13:03:49Z",
+        "ver": 1
+      },
+      "git": {
+        "data": {
+          "commits_90d": 78,
+          "contributors": 2,
+          "last_commit_age_days": 4,
+          "source": "git log/shortlog/tag",
+          "status": "ok",
+          "tags": 0
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.git",
+        "updated_at": "2026-12-26T13:03:49Z",
+        "ver": 1
+      },
+      "graph": {
+        "data": {
+          "deps_direct": 0,
+          "duplicate_crates": 10,
+          "duplicates": [
+            {
+              "crate": "base64",
+              "versions": 2
+            },
+            {
+              "crate": "block-buffer",
+              "versions": 2
+            },
+            {
+              "crate": "cpufeatures",
+              "versions": 2
+            },
+            {
+              "crate": "crypto-common",
+              "versions": 2
+            },
+            {
+              "crate": "digest",
+              "versions": 2
+            },
+            {
+              "crate": "getrandom",
+              "versions": 2
+            },
+            {
+              "crate": "hashbrown",
+              "versions": 2
+            },
+            {
+              "crate": "miniz_oxide",
+              "versions": 2
+            },
+            {
+              "crate": "rand_core",
+              "versions": 2
+            },
+            {
+              "crate": "syn",
+              "versions": 2
+            }
+          ],
+          "lock_packages": 261,
+          "source": "Cargo.lock",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.graph",
+        "updated_at": "2026-12-26T13:03:49Z",
+        "ver": 1
+      },
+      "platform": {
+        "data": {
+          "async_runtime": "sync",
+          "ci_os_runners": 0,
+          "crate_type": [
+            "lib"
+          ],
+          "edition": "2021",
+          "msrv": "1.85",
+          "no_std": false,
+          "source": "Cargo.toml + source scan + CI config",
+          "status": "ok",
+          "wasm_ci_tested": false
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.platform",
+        "updated_at": "2026-12-26T13:03:48Z",
+        "ver": 1
+      },
+      "security": {
+        "data": {
+          "advisories": [
+            {
+              "id": "RUSTSEC-2026-0387",
+              "package": "crypto-bigint",
+              "title": "Multiple timing variability issues in operations intended to be constant-time"
+            },
+            {
+              "id": "RUSTSEC-2026-0385",
+              "package": "ctutils",
+              "title": "Non-constant-time mask generation and `u128` comparisons"
+            },
+            {
+              "id": "RUSTSEC-2026-0620",
+              "package": "curve25519-dalek",
+              "title": "Scalar Multiplication Arithmetic Bug in AVX-512 Backend"
+            },
+            {
+              "id": "RUSTSEC-2026-0459",
+              "package": "libsqlite3-sys",
+              "title": "`libsqlite3-sys` via C SQLite CVE-2026-119375"
+            },
+            {
+              "id": "RUSTSEC-2023-0071",
+              "package": "rsa",
+              "title": "Marvin Attack: potential key recovery through timing sidechannels"
+            },
+            {
+              "id": "RUSTSEC-2026-0649",
+              "package": "serde_json",
+              "title": "Deserializing RawValue from Map skips JSON validation"
+            },
+            {
+              "id": "RUSTSEC-2026-0650",
+              "package": "serde_json",
+              "title": "Parsing Value from untrusted input can overflow stack"
+            },
+            {
+              "id": "RUSTSEC-2026-0659",
+              "package": "serde_json",
+              "title": "Deserialization of `bool` in a map key can produce non-UTF-8 error message"
+            },
+            {
+              "id": "RUSTSEC-2026-0367",
+              "package": "zip",
+              "title": " Insecure Preservation of SUID/SGID Bits during ZIP Extraction Leading to Potential Privilege Escalation"
+            },
+            {
+              "id": "RUSTSEC-2026-0368",
+              "package": "zip",
+              "title": "zip: `ZipArchive::extract` creates symbolic links whose attacker-controlled targets are outside the destination directory"
+            },
+            {
+              "id": "RUSTSEC-2026-0369",
+              "package": "zip",
+              "title": "ZipStreamReader::extract() and ZipArchive::extract() apply Unix permissions through symlinks without confining the target"
+            },
+            {
+              "id": "RUSTSEC-2026-0429",
+              "package": "zip",
+              "title": "zip: `ZipArchive::extract` aborts the process on a symlink entry with a large declared size"
+            },
+            {
+              "id": "RUSTSEC-2026-0545",
+              "package": "zip",
+              "title": "AES entries returned without checking their authentication code when the data ends early or is empty"
+            },
+            {
+              "id": "RUSTSEC-2026-0548",
+              "package": "zip",
+              "title": "`ZipStreamReader` extracts entries under local-header names that can differ from the central directory"
+            }
+          ],
+          "advisories_open": 14,
+          "source": "cargo audit (aperture-vault)",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.security",
+        "updated_at": "2026-12-26T13:03:48Z",
+        "ver": 1
+      },
+      "size": {
+        "data": {
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/aperture-vault/target/release",
+          "status": "not-built"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.size",
+        "updated_at": "2026-12-26T13:03:49Z",
+        "ver": 1
+      }
+    },
+    "history": {},
+    "metrics": [
+      {
+        "label": "measured",
+        "name": "ci.pass_rate.30d",
+        "source": "https://github.com/WyattAu/aperture-vault/actions",
+        "unit": "ratio",
+        "value": 0.469
+      },
+      {
+        "label": "measured",
+        "name": "ci.runs_completed.30d",
+        "source": "https://github.com/WyattAu/aperture-vault/actions",
+        "unit": "count",
+        "value": 32
+      },
+      {
+        "label": "measured",
+        "name": "security.advisories.open",
+        "source": "cargo audit",
+        "unit": "count",
+        "value": 14
+      }
+    ],
+    "repo": "aperture-vault",
+    "repo_slug": "WyattAu/aperture-vault"
+  },
+  "fmt": "estate.data",
+  "kind": "estate.metrics.snapshot",
+  "updated_at": "2026-12-26T13:03:49Z",
+  "ver": 1
+}
