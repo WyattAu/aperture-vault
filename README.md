@@ -12,8 +12,8 @@ See [SPEC.md](SPEC.md) for the full Immich comparison and architecture.
 <td valign="top">
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
-<tr><td>ci.pass_rate.30d</td><td>46.9 %</td><td></td></tr>
-<tr><td>ci.runs_completed.30d</td><td>32</td><td></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>45.5 %</td><td></td></tr>
+<tr><td>ci.runs_completed.30d</td><td>33</td><td></td></tr>
 <tr><td>security.advisories.open</td><td>14</td><td></td></tr>
 </table>
 </td>

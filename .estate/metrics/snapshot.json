@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-26T13:03:49Z",
-    "commit": "5ad2a4a",
+    "collected_at": "2026-12-26T20:11:55Z",
+    "commit": "d1b9dc5",
     "families": {
       "cargo": {
         "data": {
@@ -14,18 +14,18 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-26T13:03:42Z",
+        "updated_at": "2026-12-26T20:11:51Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-21T23:09:39Z",
+            "at": "2026-12-26T13:07:24Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.469,
+          "pass_rate": 0.455,
           "repo": "WyattAu/aperture-vault",
-          "runs_completed": 32,
+          "runs_completed": 33,
           "runs_success": 15,
           "source": "https://github.com/WyattAu/aperture-vault/actions",
           "status": "ok",
@@ -33,7 +33,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-26T13:03:44Z",
+        "updated_at": "2026-12-26T20:11:52Z",
         "ver": 1
       },
       "code": {
@@ -50,7 +50,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-26T13:03:48Z",
+        "updated_at": "2026-12-26T20:11:54Z",
         "ver": 1
       },
       "competitors": {
@@ -74,7 +74,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-26T13:03:49Z",
+        "updated_at": "2026-12-26T20:11:55Z",
         "ver": 1
       },
       "docs": {
@@ -88,21 +88,21 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-26T13:03:49Z",
+        "updated_at": "2026-12-26T20:11:55Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 78,
+          "commits_90d": 79,
           "contributors": 2,
-          "last_commit_age_days": 4,
+          "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
           "status": "ok",
           "tags": 0
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-26T13:03:49Z",
+        "updated_at": "2026-12-26T20:11:55Z",
         "ver": 1
       },
       "graph": {
@@ -157,7 +157,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-26T13:03:49Z",
+        "updated_at": "2026-12-26T20:11:55Z",
         "ver": 1
       },
       "platform": {
@@ -176,7 +176,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-26T13:03:48Z",
+        "updated_at": "2026-12-26T20:11:54Z",
         "ver": 1
       },
       "security": {
@@ -259,7 +259,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-26T13:03:48Z",
+        "updated_at": "2026-12-26T20:11:54Z",
         "ver": 1
       },
       "size": {
@@ -269,7 +269,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-26T13:03:49Z",
+        "updated_at": "2026-12-26T20:11:55Z",
         "ver": 1
       }
     },
@@ -280,14 +280,14 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/aperture-vault/actions",
         "unit": "ratio",
-        "value": 0.469
+        "value": 0.455
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/aperture-vault/actions",
         "unit": "count",
-        "value": 32
+        "value": 33
       },
       {
         "label": "measured",
@@ -302,6 +302,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-26T13:03:49Z",
+  "updated_at": "2026-12-26T20:11:55Z",
   "ver": 1
 }
