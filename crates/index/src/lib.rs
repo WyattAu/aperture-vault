@@ -38,8 +38,10 @@ fn read_asset(row: &rusqlite::Row<'_>) -> rusqlite::Result<AssetRecord> {
         model: row.get(5)?,
         latitude: row.get(6)?,
         longitude: row.get(7)?,
-        duration_ms: row.get(8)?,
-        byte_len: row.get(9)?,
+        duration_ms: row
+            .get::<_, Option<i64>>(8)
+            .map(|v| v.map(|x| u64::try_from(x).unwrap_or(0)))?,
+        byte_len: row.get::<_, i64>(9).map(|v| u64::try_from(v).unwrap_or(0))?,
         file_name: row.get(10)?,
         sha1: row.get(11)?,
         thumbhash: row.get(12)?,
@@ -238,8 +240,8 @@ impl Index {
                 r.model,
                 r.latitude,
                 r.longitude,
-                r.duration_ms,
-                r.byte_len,
+                r.duration_ms.map(|v| i64::try_from(v).unwrap_or(i64::MAX)),
+                i64::try_from(r.byte_len).unwrap_or(i64::MAX),
                 r.file_name,
                 r.sha1,
                 r.thumbhash,
@@ -416,7 +418,7 @@ impl Index {
             .query_row(
                 "SELECT count(*) FROM assets WHERE trashed_at IS NOT NULL",
                 [],
-                |row| row.get(0),
+                |row| row.get::<_, i64>(0).map(|v| u64::try_from(v).unwrap_or(0)),
             )
             .map_err(IndexError::from)
     }
@@ -505,7 +507,7 @@ impl Index {
             .query_row(
                 "SELECT COALESCE(sum(byte_len), 0) FROM assets WHERE trashed_at IS NULL",
                 [],
-                |row| row.get(0),
+                |row| row.get::<_, i64>(0).map(|v| u64::try_from(v).unwrap_or(0)),
             )
             .map_err(IndexError::from)
     }
@@ -585,7 +587,13 @@ impl Index {
                  FROM assets
                  WHERE trashed_at IS NULL",
                 [],
-                |row| Ok((row.get(0)?, row.get(1)?, row.get(2)?)),
+                |row| {
+                    Ok((
+                        u64::try_from(row.get::<_, i64>(0)?).unwrap_or(0),
+                        u64::try_from(row.get::<_, i64>(1)?).unwrap_or(0),
+                        u64::try_from(row.get::<_, i64>(2)?).unwrap_or(0),
+                    ))
+                },
             )
             .map_err(IndexError::from)
     }
@@ -665,7 +673,12 @@ impl Index {
              GROUP BY day
              ORDER BY day DESC",
         )?;
-        let rows = stmt.query_map([], |row| Ok((row.get(0)?, row.get(1)?)))?;
+        let rows = stmt.query_map([], |row| {
+            Ok((
+                row.get::<_, String>(0)?,
+                u64::try_from(row.get::<_, i64>(1)?).unwrap_or(0),
+            ))
+        })?;
         rows.collect::<Result<Vec<_>, _>>()
             .map_err(IndexError::from)
     }
@@ -793,7 +806,7 @@ impl Index {
                 description: row.get(2)?,
                 created_at: row.get(3)?,
                 updated_at: row.get(4)?,
-                asset_count: row.get::<_, u64>(5)?,
+                asset_count: row.get::<_, i64>(5).map(|v| u64::try_from(v).unwrap_or(0))?,
                 thumbnail_address: row.get(6)?,
             })
         })?;
@@ -1049,9 +1062,8 @@ impl Index {
             .query_row(
                 "SELECT count(*) FROM album_assets WHERE album_id = ?1 AND address = ?2",
                 rusqlite::params![album_id, address],
-                |row| row.get::<_, u64>(0),
+                |row| row.get::<_, i64>(0).map(|n| n > 0),
             )
-            .map(|n| n > 0)
             .map_err(IndexError::from)
     }
 
@@ -1106,7 +1118,7 @@ impl Index {
             .query_row(
                 "SELECT count(*) FROM assets WHERE trashed_at IS NULL",
                 [],
-                |row| row.get(0),
+                |row| row.get::<_, i64>(0).map(|v| u64::try_from(v).unwrap_or(0)),
             )
             .map_err(IndexError::from)
     }

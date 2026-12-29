@@ -10,7 +10,7 @@ keywords = ["sqlite", "index", "timeline", "photos"]
 categories = ["database-implementations"]
 
 [dependencies]
-rusqlite = { version = "0.32", features = ["bundled"] }
+rusqlite = { version = "0.44", features = ["bundled"] }
 serde = { version = "1", features = ["derive"] }
 thiserror = "2"
 
