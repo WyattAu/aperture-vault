@@ -26,7 +26,7 @@ tower = { version = "0.5", features = ["util"] }
 http-body-util = "0.1"
 
 [dev-dependencies]
-zip = { version = "2", default-features = false, features = ["deflate"] }
+zip = { version = "9", default-features = false, features = ["deflate"] }
 rusqlite = "0.44"
 sha1 = "0.10"
 image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
