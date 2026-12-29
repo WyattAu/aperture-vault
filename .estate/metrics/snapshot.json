@@ -1,17 +1,138 @@
 {
   "data": {
-    "collected_at": "2026-12-28T05:01:30Z",
-    "commit": "f2f7215",
+    "collected_at": "2026-12-29T05:01:24Z",
+    "commit": "4e29b29",
     "families": {
       "bench": {
         "data": {
-          "dir": "/home/wyatt/dev/src/github.com/WyattAu/aperture-vault/target/criterion",
-          "source": "target/criterion (existing bench output)",
-          "status": "no-benches"
+          "benches": [
+            {
+              "mean_ms": 0.005069087982826782,
+              "name": "cas-get.1kib",
+              "p50_ms": 0.005085857444444445,
+              "p90_ms": 0.005148300624999999,
+              "p95_ms": 0.005170767769230769,
+              "p999_ms": 0.00537447,
+              "p99_ms": 0.005210676785714286,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.023631685964725143,
+              "name": "cas-get.1mib",
+              "p50_ms": 0.023765027083333334,
+              "p90_ms": 0.024239232142857146,
+              "p95_ms": 0.02429526870748299,
+              "p999_ms": 0.02571018775510204,
+              "p99_ms": 0.025070845238095236,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.005894458029705789,
+              "name": "cas-get.64kib",
+              "p50_ms": 0.005933412790697675,
+              "p90_ms": 0.0060540728980322,
+              "p95_ms": 0.006090572243755383,
+              "p999_ms": 0.006672110465116279,
+              "p99_ms": 0.006254716569767442,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.0012856361667559308,
+              "name": "cas-hash.1kib",
+              "p50_ms": 0.0012833811071892996,
+              "p90_ms": 0.0013139042045947117,
+              "p95_ms": 0.0013218806005437997,
+              "p999_ms": 0.001702497450358703,
+              "p99_ms": 0.0013705117499535574,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.10217072803182184,
+              "name": "cas-hash.1mib",
+              "p50_ms": 0.1014131,
+              "p90_ms": 0.1039653125,
+              "p95_ms": 0.10565027857142856,
+              "p999_ms": 0.13205373666666667,
+              "p99_ms": 0.12864226721311475,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.006529179565457794,
+              "name": "cas-hash.64kib",
+              "p50_ms": 0.006525287012987014,
+              "p90_ms": 0.006600052732981304,
+              "p95_ms": 0.006617785820736641,
+              "p999_ms": 0.008372392248376624,
+              "p99_ms": 0.007220307200152788,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.22302259744036476,
+              "name": "cas-put.1kib",
+              "p50_ms": 0.21427594444444445,
+              "p90_ms": 0.26866144047619045,
+              "p95_ms": 0.2773645793814433,
+              "p999_ms": 0.32337827142857145,
+              "p99_ms": 0.3080099142857143,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.5771256908656915,
+              "name": "cas-put.1mib",
+              "p50_ms": 0.4469530681818182,
+              "p90_ms": 0.7194376842105263,
+              "p95_ms": 0.72387835,
+              "p999_ms": 3.478768710526316,
+              "p99_ms": 0.8355540188679246,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.3834119886719784,
+              "name": "cas-put.64kib",
+              "p50_ms": 0.380735925,
+              "p90_ms": 0.3999276474358974,
+              "p95_ms": 0.4029244611111111,
+              "p999_ms": 0.4096318172043011,
+              "p99_ms": 0.4062824367088607,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.006273438973425047,
+              "name": "cas-verify.1kib",
+              "p50_ms": 0.006175576181872929,
+              "p90_ms": 0.006442195987654321,
+              "p95_ms": 0.006502331863609641,
+              "p999_ms": 0.009559630895853115,
+              "p99_ms": 0.00788122396807582,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.12190456582697227,
+              "name": "cas-verify.1mib",
+              "p50_ms": 0.12192923628691985,
+              "p90_ms": 0.12504763813813813,
+              "p95_ms": 0.12538456770833334,
+              "p999_ms": 0.13251689694041868,
+              "p99_ms": 0.12633191011235956,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.012112738769370851,
+              "name": "cas-verify.64kib",
+              "p50_ms": 0.011906818008877615,
+              "p90_ms": 0.01240709482636428,
+              "p95_ms": 0.012639185542168674,
+              "p999_ms": 0.01765638170865279,
+              "p99_ms": 0.014207617335011687,
+              "samples": 100
+            }
+          ],
+          "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+          "status": "ok"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-28T05:01:29Z",
+        "updated_at": "2026-12-29T05:01:20Z",
         "ver": 1
       },
       "cargo": {
@@ -25,26 +146,26 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-28T05:01:24Z",
+        "updated_at": "2026-12-29T05:01:16Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-27T06:40:27Z",
+            "at": "2026-12-29T02:05:19Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.381,
+          "pass_rate": 0.354,
           "repo": "WyattAu/aperture-vault",
-          "runs_completed": 42,
-          "runs_success": 16,
+          "runs_completed": 48,
+          "runs_success": 17,
           "source": "https://github.com/WyattAu/aperture-vault/actions",
           "status": "ok",
           "window_days": 30
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-28T05:01:26Z",
+        "updated_at": "2026-12-29T05:01:18Z",
         "ver": 1
       },
       "code": {
@@ -52,7 +173,7 @@
           "edition": "2021",
           "features": 0,
           "files": 34,
-          "lines": 10128,
+          "lines": 10140,
           "msrv": "1.85",
           "source": "source scan + Cargo.toml",
           "status": "ok",
@@ -61,7 +182,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-28T05:01:28Z",
+        "updated_at": "2026-12-29T05:01:20Z",
         "ver": 1
       },
       "competitors": {
@@ -85,7 +206,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-28T05:01:29Z",
+        "updated_at": "2026-12-29T05:01:20Z",
         "ver": 1
       },
       "docs": {
@@ -99,13 +220,13 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-28T05:01:29Z",
+        "updated_at": "2026-12-29T05:01:20Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 86,
-          "contributors": 2,
+          "commits_90d": 92,
+          "contributors": 3,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
           "status": "ok",
@@ -113,13 +234,13 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-28T05:01:29Z",
+        "updated_at": "2026-12-29T05:01:20Z",
         "ver": 1
       },
       "graph": {
         "data": {
           "deps_direct": 0,
-          "duplicate_crates": 12,
+          "duplicate_crates": 11,
           "duplicates": [
             {
               "crate": "base64",
@@ -146,10 +267,6 @@
               "versions": 2
             },
             {
-              "crate": "hashbrown",
-              "versions": 2
-            },
-            {
               "crate": "miniz_oxide",
               "versions": 2
             },
@@ -170,13 +287,13 @@
               "versions": 2
             }
           ],
-          "lock_packages": 262,
+          "lock_packages": 235,
           "source": "Cargo.lock",
           "status": "ok"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-28T05:01:29Z",
+        "updated_at": "2026-12-29T05:01:20Z",
         "ver": 1
       },
       "platform": {
@@ -195,7 +312,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-28T05:01:28Z",
+        "updated_at": "2026-12-29T05:01:20Z",
         "ver": 1
       },
       "progress": {
@@ -203,7 +320,7 @@
           "files": 34,
           "fixme": 0,
           "hack": 0,
-          "lines": 10128,
+          "lines": 10140,
           "open_issues": 2,
           "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
           "status": "ok",
@@ -211,7 +328,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.progress",
-        "updated_at": "2026-12-28T05:01:29Z",
+        "updated_at": "2026-12-29T05:01:21Z",
         "ver": 1
       },
       "secrets": {
@@ -223,70 +340,19 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.secrets",
-        "updated_at": "2026-12-28T05:01:29Z",
+        "updated_at": "2026-12-29T05:01:21Z",
         "ver": 1
       },
       "security": {
         "data": {
-          "advisories": [
-            {
-              "id": "RUSTSEC-2026-0387",
-              "package": "crypto-bigint",
-              "title": "Multiple timing variability issues in operations intended to be constant-time"
-            },
-            {
-              "id": "RUSTSEC-2026-0620",
-              "package": "curve25519-dalek",
-              "title": "Scalar Multiplication Arithmetic Bug in AVX-512 Backend"
-            },
-            {
-              "id": "RUSTSEC-2026-0459",
-              "package": "libsqlite3-sys",
-              "title": "`libsqlite3-sys` via C SQLite CVE-2026-119375"
-            },
-            {
-              "id": "RUSTSEC-2023-0071",
-              "package": "rsa",
-              "title": "Marvin Attack: potential key recovery through timing sidechannels"
-            },
-            {
-              "id": "RUSTSEC-2026-0367",
-              "package": "zip",
-              "title": " Insecure Preservation of SUID/SGID Bits during ZIP Extraction Leading to Potential Privilege Escalation"
-            },
-            {
-              "id": "RUSTSEC-2026-0368",
-              "package": "zip",
-              "title": "zip: `ZipArchive::extract` creates symbolic links whose attacker-controlled targets are outside the destination directory"
-            },
-            {
-              "id": "RUSTSEC-2026-0369",
-              "package": "zip",
-              "title": "ZipStreamReader::extract() and ZipArchive::extract() apply Unix permissions through symlinks without confining the target"
-            },
-            {
-              "id": "RUSTSEC-2026-0429",
-              "package": "zip",
-              "title": "zip: `ZipArchive::extract` aborts the process on a symlink entry with a large declared size"
-            },
-            {
-              "id": "RUSTSEC-2026-0545",
-              "package": "zip",
-              "title": "AES entries returned without checking their authentication code when the data ends early or is empty"
-            },
-            {
-              "id": "RUSTSEC-2026-0548",
-              "package": "zip",
-              "title": "`ZipStreamReader` extracts entries under local-header names that can differ from the central directory"
-            }
-          ],
-          "advisories_open": 10,
+          "advisories": [],
+          "advisories_open": 0,
           "source": "cargo audit (aperture-vault)",
           "status": "ok"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-28T05:01:27Z",
+        "updated_at": "2026-12-29T05:01:20Z",
         "ver": 1
       },
       "size": {
@@ -296,11 +362,659 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-28T05:01:29Z",
+        "updated_at": "2026-12-29T05:01:20Z",
         "ver": 1
       }
     },
     "history": {
+      "bench.cas-get.1kib.p50": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.0022544308390022674
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.0022544308390022674
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.0022544308390022674
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.0022544308390022674
+        }
+      ],
+      "bench.cas-get.1kib.p95": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.0023001783824640964
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.0023001783824640964
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.0023001783824640964
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.0023001783824640964
+        }
+      ],
+      "bench.cas-get.1kib.p99": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.0023109708454810496
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.0023109708454810496
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.0023109708454810496
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.0023109708454810496
+        }
+      ],
+      "bench.cas-get.1mib.p50": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.0676098380952381
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.0676098380952381
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.0676098380952381
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.0676098380952381
+        }
+      ],
+      "bench.cas-get.1mib.p95": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.07775492457912457
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.07775492457912457
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.07775492457912457
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.07775492457912457
+        }
+      ],
+      "bench.cas-get.1mib.p99": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.07994536280701754
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.07994536280701754
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.07994536280701754
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.07994536280701754
+        }
+      ],
+      "bench.cas-get.64kib.p50": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.005936607142857143
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.005936607142857143
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.005936607142857143
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.005936607142857143
+        }
+      ],
+      "bench.cas-get.64kib.p95": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.006448142616642616
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.006448142616642616
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.006448142616642616
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.006448142616642616
+        }
+      ],
+      "bench.cas-get.64kib.p99": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.006509531426011264
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.006509531426011264
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.006509531426011264
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.006509531426011264
+        }
+      ],
+      "bench.cas-hash.1kib.p50": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.0008716198838606327
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.0008716198838606327
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.0008716198838606327
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.0008716198838606327
+        }
+      ],
+      "bench.cas-hash.1kib.p95": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.0008791847016419704
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.0008791847016419704
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.0008791847016419704
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.0008791847016419704
+        }
+      ],
+      "bench.cas-hash.1kib.p99": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.000881688986784141
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.000881688986784141
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.000881688986784141
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.000881688986784141
+        }
+      ],
+      "bench.cas-hash.1mib.p50": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.26577930555555557
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.26577930555555557
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.26577930555555557
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.26577930555555557
+        }
+      ],
+      "bench.cas-hash.1mib.p95": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.27414503611111113
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.27414503611111113
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.27414503611111113
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.27414503611111113
+        }
+      ],
+      "bench.cas-hash.1mib.p99": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.27645585294117647
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.27645585294117647
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.27645585294117647
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.27645585294117647
+        }
+      ],
+      "bench.cas-hash.64kib.p50": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.018460298353909464
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.018460298353909464
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.018460298353909464
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.018460298353909464
+        }
+      ],
+      "bench.cas-hash.64kib.p95": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.018815767806267807
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.018815767806267807
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.018815767806267807
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.018815767806267807
+        }
+      ],
+      "bench.cas-hash.64kib.p99": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.01918422145061728
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.01918422145061728
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.01918422145061728
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.01918422145061728
+        }
+      ],
+      "bench.cas-put.1kib.p50": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.030161974137931036
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.030161974137931036
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.030161974137931036
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.030161974137931036
+        }
+      ],
+      "bench.cas-put.1kib.p95": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.03370466206896552
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.03370466206896552
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.03370466206896552
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.03370466206896552
+        }
+      ],
+      "bench.cas-put.1kib.p99": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.03432829286726499
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.03432829286726499
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.03432829286726499
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.03432829286726499
+        }
+      ],
+      "bench.cas-put.1mib.p50": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.5288453671875
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.5288453671875
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.5288453671875
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.5288453671875
+        }
+      ],
+      "bench.cas-put.1mib.p95": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.5952169897959183
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.5952169897959183
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.5952169897959183
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.5952169897959183
+        }
+      ],
+      "bench.cas-put.1mib.p99": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.624918
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.624918
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.624918
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.624918
+        }
+      ],
+      "bench.cas-put.64kib.p50": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.05978602806122449
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.05978602806122449
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.05978602806122449
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.05978602806122449
+        }
+      ],
+      "bench.cas-put.64kib.p95": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.06354553583333333
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.06354553583333333
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.06354553583333333
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.06354553583333333
+        }
+      ],
+      "bench.cas-put.64kib.p99": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.06885570833333333
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.06885570833333333
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.06885570833333333
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.06885570833333333
+        }
+      ],
+      "bench.cas-verify.1kib.p50": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.0057357568774815655
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.0057357568774815655
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.0057357568774815655
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.0057357568774815655
+        }
+      ],
+      "bench.cas-verify.1kib.p95": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.005809519725913621
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.005809519725913621
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.005809519725913621
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.005809519725913621
+        }
+      ],
+      "bench.cas-verify.1kib.p99": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.0058394312374389894
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.0058394312374389894
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.0058394312374389894
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.0058394312374389894
+        }
+      ],
+      "bench.cas-verify.1mib.p50": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.3471478020833333
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.3471478020833333
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.3471478020833333
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.3471478020833333
+        }
+      ],
+      "bench.cas-verify.1mib.p95": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.3821944888888889
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.3821944888888889
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.3821944888888889
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.3821944888888889
+        }
+      ],
+      "bench.cas-verify.1mib.p99": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.3875492
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.3875492
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.3875492
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.3875492
+        }
+      ],
+      "bench.cas-verify.64kib.p50": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.023323885509838996
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.023323885509838996
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.023323885509838996
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.023323885509838996
+        }
+      ],
+      "bench.cas-verify.64kib.p95": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.023686837209302324
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.023686837209302324
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.023686837209302324
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.023686837209302324
+        }
+      ],
+      "bench.cas-verify.64kib.p99": [
+        {
+          "ts": "2026-12-26T21:28:19Z",
+          "value": 0.024265244068592907
+        },
+        {
+          "ts": "2026-12-27T05:02:34Z",
+          "value": 0.024265244068592907
+        },
+        {
+          "ts": "2026-12-27T05:14:06Z",
+          "value": 0.024265244068592907
+        },
+        {
+          "ts": "2026-12-27T05:33:36Z",
+          "value": 0.024265244068592907
+        }
+      ],
       "ci.pass_rate.30d": [
         {
           "ts": "2026-12-26T13:03:49Z",
@@ -325,6 +1039,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.405
+        },
+        {
+          "ts": "2026-12-28T05:01:30Z",
+          "value": 0.381
         }
       ],
       "ci.runs_completed.30d": [
@@ -351,6 +1069,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 37.0
+        },
+        {
+          "ts": "2026-12-28T05:01:30Z",
+          "value": 42.0
         }
       ],
       "code.files": [
@@ -360,6 +1082,10 @@
         },
         {
           "ts": "2026-12-27T05:33:36Z",
+          "value": 34.0
+        },
+        {
+          "ts": "2026-12-28T05:01:30Z",
           "value": 34.0
         }
       ],
@@ -371,6 +1097,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 10128.0
+        },
+        {
+          "ts": "2026-12-28T05:01:30Z",
+          "value": 10128.0
         }
       ],
       "code.unsafe_blocks": [
@@ -380,6 +1110,10 @@
         },
         {
           "ts": "2026-12-27T05:33:36Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-28T05:01:30Z",
           "value": 1.0
         }
       ],
@@ -391,6 +1125,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 385.0
+        },
+        {
+          "ts": "2026-12-28T05:01:30Z",
+          "value": 385.0
         }
       ],
       "graph.deps_direct": [
@@ -400,6 +1138,10 @@
         },
         {
           "ts": "2026-12-27T05:33:36Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-28T05:01:30Z",
           "value": 0.0
         }
       ],
@@ -411,6 +1153,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 12.0
+        },
+        {
+          "ts": "2026-12-28T05:01:30Z",
+          "value": 12.0
         }
       ],
       "graph.lock_packages": [
@@ -420,6 +1166,10 @@
         },
         {
           "ts": "2026-12-27T05:33:36Z",
+          "value": 262.0
+        },
+        {
+          "ts": "2026-12-28T05:01:30Z",
           "value": 262.0
         }
       ],
@@ -431,6 +1181,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.0
+        },
+        {
+          "ts": "2026-12-28T05:01:30Z",
+          "value": 0.0
         }
       ],
       "progress.open_issues": [
@@ -441,6 +1195,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 2.0
+        },
+        {
+          "ts": "2026-12-28T05:01:30Z",
+          "value": 2.0
         }
       ],
       "progress.todo": [
@@ -450,6 +1208,10 @@
         },
         {
           "ts": "2026-12-27T05:33:36Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-28T05:01:30Z",
           "value": 0.0
         }
       ],
@@ -477,6 +1239,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 10.0
+        },
+        {
+          "ts": "2026-12-28T05:01:30Z",
+          "value": 10.0
         }
       ],
       "security.secrets_found": [
@@ -487,6 +1253,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.0
+        },
+        {
+          "ts": "2026-12-28T05:01:30Z",
+          "value": 0.0
         }
       ]
     },
@@ -496,28 +1266,28 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/aperture-vault/actions",
         "unit": "ratio",
-        "value": 0.381
+        "value": 0.354
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/aperture-vault/actions",
         "unit": "count",
-        "value": 42
+        "value": 48
       },
       {
         "label": "measured",
         "name": "security.advisories.open",
         "source": "cargo audit",
         "unit": "count",
-        "value": 10
+        "value": 0
       },
       {
         "label": "measured",
         "name": "code.lines",
         "source": "source scan + Cargo.toml",
         "unit": "count",
-        "value": 10128
+        "value": 10140
       },
       {
         "label": "measured",
@@ -552,7 +1322,7 @@
         "name": "graph.lock_packages",
         "source": "Cargo.lock",
         "unit": "count",
-        "value": 262
+        "value": 235
       },
       {
         "label": "measured",
@@ -566,7 +1336,259 @@
         "name": "graph.duplicate_crates",
         "source": "Cargo.lock",
         "unit": "count",
-        "value": 12
+        "value": 11
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.1kib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.005085857444444445
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.1kib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.005170767769230769
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.1kib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.005210676785714286
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.1mib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.023765027083333334
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.1mib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.02429526870748299
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.1mib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.025070845238095236
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.64kib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.005933412790697675
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.64kib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.006090572243755383
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-get.64kib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.006254716569767442
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.1kib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0012833811071892996
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.1kib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0013218806005437997
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.1kib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0013705117499535574
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.1mib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.1014131
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.1mib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.10565027857142856
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.1mib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.12864226721311475
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.64kib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.006525287012987014
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.64kib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.006617785820736641
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-hash.64kib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.007220307200152788
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.1kib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.21427594444444445
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.1kib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.2773645793814433
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.1kib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.3080099142857143
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.1mib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.4469530681818182
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.1mib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.72387835
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.1mib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.8355540188679246
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.64kib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.380735925
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.64kib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.4029244611111111
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-put.64kib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.4062824367088607
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.1kib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.006175576181872929
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.1kib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.006502331863609641
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.1kib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.00788122396807582
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.1mib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.12192923628691985
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.1mib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.12538456770833334
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.1mib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.12633191011235956
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.64kib.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.011906818008877615
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.64kib.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.012639185542168674
+      },
+      {
+        "label": "measured",
+        "name": "bench.cas-verify.64kib.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.014207617335011687
       },
       {
         "label": "measured",
@@ -602,6 +1624,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-28T05:01:30Z",
+  "updated_at": "2026-12-29T05:01:24Z",
   "ver": 1
 }
