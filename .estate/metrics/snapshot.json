@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-29T05:01:24Z",
-    "commit": "4e29b29",
+    "collected_at": "2026-12-30T05:03:25Z",
+    "commit": "356f4bf",
     "families": {
       "bench": {
         "data": {
@@ -132,7 +132,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-29T05:01:20Z",
+        "updated_at": "2026-12-30T05:03:21Z",
         "ver": 1
       },
       "cargo": {
@@ -146,18 +146,18 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-29T05:01:16Z",
+        "updated_at": "2026-12-30T05:03:15Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-29T02:05:19Z",
+            "at": "2026-12-30T02:59:19Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.354,
+          "pass_rate": 0.347,
           "repo": "WyattAu/aperture-vault",
-          "runs_completed": 48,
+          "runs_completed": 49,
           "runs_success": 17,
           "source": "https://github.com/WyattAu/aperture-vault/actions",
           "status": "ok",
@@ -165,7 +165,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-29T05:01:18Z",
+        "updated_at": "2026-12-30T05:03:18Z",
         "ver": 1
       },
       "code": {
@@ -173,7 +173,7 @@
           "edition": "2021",
           "features": 0,
           "files": 34,
-          "lines": 10140,
+          "lines": 10157,
           "msrv": "1.85",
           "source": "source scan + Cargo.toml",
           "status": "ok",
@@ -182,7 +182,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-29T05:01:20Z",
+        "updated_at": "2026-12-30T05:03:20Z",
         "ver": 1
       },
       "competitors": {
@@ -206,7 +206,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-29T05:01:20Z",
+        "updated_at": "2026-12-30T05:03:21Z",
         "ver": 1
       },
       "docs": {
@@ -220,12 +220,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-29T05:01:20Z",
+        "updated_at": "2026-12-30T05:03:21Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 92,
+          "commits_90d": 94,
           "contributors": 3,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -234,7 +234,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-29T05:01:20Z",
+        "updated_at": "2026-12-30T05:03:21Z",
         "ver": 1
       },
       "graph": {
@@ -287,13 +287,13 @@
               "versions": 2
             }
           ],
-          "lock_packages": 235,
+          "lock_packages": 236,
           "source": "Cargo.lock",
           "status": "ok"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-29T05:01:20Z",
+        "updated_at": "2026-12-30T05:03:21Z",
         "ver": 1
       },
       "platform": {
@@ -312,7 +312,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-29T05:01:20Z",
+        "updated_at": "2026-12-30T05:03:20Z",
         "ver": 1
       },
       "progress": {
@@ -320,7 +320,7 @@
           "files": 34,
           "fixme": 0,
           "hack": 0,
-          "lines": 10140,
+          "lines": 10157,
           "open_issues": 2,
           "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
           "status": "ok",
@@ -328,7 +328,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.progress",
-        "updated_at": "2026-12-29T05:01:21Z",
+        "updated_at": "2026-12-30T05:03:22Z",
         "ver": 1
       },
       "secrets": {
@@ -340,7 +340,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.secrets",
-        "updated_at": "2026-12-29T05:01:21Z",
+        "updated_at": "2026-12-30T05:03:22Z",
         "ver": 1
       },
       "security": {
@@ -348,11 +348,13 @@
           "advisories": [],
           "advisories_open": 0,
           "source": "cargo audit (aperture-vault)",
-          "status": "ok"
+          "status": "ok",
+          "vulns": 0,
+          "warnings": 1
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-29T05:01:20Z",
+        "updated_at": "2026-12-30T05:03:20Z",
         "ver": 1
       },
       "size": {
@@ -362,7 +364,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-29T05:01:20Z",
+        "updated_at": "2026-12-30T05:03:21Z",
         "ver": 1
       }
     },
@@ -383,6 +385,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.0022544308390022674
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.005085857444444445
         }
       ],
       "bench.cas-get.1kib.p95": [
@@ -401,6 +407,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.0023001783824640964
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.005170767769230769
         }
       ],
       "bench.cas-get.1kib.p99": [
@@ -419,6 +429,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.0023109708454810496
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.005210676785714286
         }
       ],
       "bench.cas-get.1mib.p50": [
@@ -437,6 +451,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.0676098380952381
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.023765027083333334
         }
       ],
       "bench.cas-get.1mib.p95": [
@@ -455,6 +473,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.07775492457912457
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.02429526870748299
         }
       ],
       "bench.cas-get.1mib.p99": [
@@ -473,6 +495,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.07994536280701754
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.025070845238095236
         }
       ],
       "bench.cas-get.64kib.p50": [
@@ -491,6 +517,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.005936607142857143
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.005933412790697675
         }
       ],
       "bench.cas-get.64kib.p95": [
@@ -509,6 +539,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.006448142616642616
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.006090572243755383
         }
       ],
       "bench.cas-get.64kib.p99": [
@@ -527,6 +561,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.006509531426011264
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.006254716569767442
         }
       ],
       "bench.cas-hash.1kib.p50": [
@@ -545,6 +583,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.0008716198838606327
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.0012833811071892996
         }
       ],
       "bench.cas-hash.1kib.p95": [
@@ -563,6 +605,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.0008791847016419704
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.0013218806005437997
         }
       ],
       "bench.cas-hash.1kib.p99": [
@@ -581,6 +627,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.000881688986784141
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.0013705117499535574
         }
       ],
       "bench.cas-hash.1mib.p50": [
@@ -599,6 +649,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.26577930555555557
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.1014131
         }
       ],
       "bench.cas-hash.1mib.p95": [
@@ -617,6 +671,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.27414503611111113
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.10565027857142856
         }
       ],
       "bench.cas-hash.1mib.p99": [
@@ -635,6 +693,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.27645585294117647
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.12864226721311475
         }
       ],
       "bench.cas-hash.64kib.p50": [
@@ -653,6 +715,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.018460298353909464
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.006525287012987014
         }
       ],
       "bench.cas-hash.64kib.p95": [
@@ -671,6 +737,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.018815767806267807
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.006617785820736641
         }
       ],
       "bench.cas-hash.64kib.p99": [
@@ -689,6 +759,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.01918422145061728
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.007220307200152788
         }
       ],
       "bench.cas-put.1kib.p50": [
@@ -707,6 +781,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.030161974137931036
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.21427594444444445
         }
       ],
       "bench.cas-put.1kib.p95": [
@@ -725,6 +803,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.03370466206896552
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.2773645793814433
         }
       ],
       "bench.cas-put.1kib.p99": [
@@ -743,6 +825,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.03432829286726499
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.3080099142857143
         }
       ],
       "bench.cas-put.1mib.p50": [
@@ -761,6 +847,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.5288453671875
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.4469530681818182
         }
       ],
       "bench.cas-put.1mib.p95": [
@@ -779,6 +869,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.5952169897959183
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.72387835
         }
       ],
       "bench.cas-put.1mib.p99": [
@@ -797,6 +891,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.624918
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.8355540188679246
         }
       ],
       "bench.cas-put.64kib.p50": [
@@ -815,6 +913,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.05978602806122449
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.380735925
         }
       ],
       "bench.cas-put.64kib.p95": [
@@ -833,6 +935,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.06354553583333333
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.4029244611111111
         }
       ],
       "bench.cas-put.64kib.p99": [
@@ -851,6 +957,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.06885570833333333
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.4062824367088607
         }
       ],
       "bench.cas-verify.1kib.p50": [
@@ -869,6 +979,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.0057357568774815655
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.006175576181872929
         }
       ],
       "bench.cas-verify.1kib.p95": [
@@ -887,6 +1001,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.005809519725913621
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.006502331863609641
         }
       ],
       "bench.cas-verify.1kib.p99": [
@@ -905,6 +1023,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.0058394312374389894
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.00788122396807582
         }
       ],
       "bench.cas-verify.1mib.p50": [
@@ -923,6 +1045,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.3471478020833333
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.12192923628691985
         }
       ],
       "bench.cas-verify.1mib.p95": [
@@ -941,6 +1067,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.3821944888888889
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.12538456770833334
         }
       ],
       "bench.cas-verify.1mib.p99": [
@@ -959,6 +1089,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.3875492
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.12633191011235956
         }
       ],
       "bench.cas-verify.64kib.p50": [
@@ -977,6 +1111,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.023323885509838996
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.011906818008877615
         }
       ],
       "bench.cas-verify.64kib.p95": [
@@ -995,6 +1133,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.023686837209302324
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.012639185542168674
         }
       ],
       "bench.cas-verify.64kib.p99": [
@@ -1013,6 +1155,10 @@
         {
           "ts": "2026-12-27T05:33:36Z",
           "value": 0.024265244068592907
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.014207617335011687
         }
       ],
       "ci.pass_rate.30d": [
@@ -1043,6 +1189,10 @@
         {
           "ts": "2026-12-28T05:01:30Z",
           "value": 0.381
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.354
         }
       ],
       "ci.runs_completed.30d": [
@@ -1073,6 +1223,10 @@
         {
           "ts": "2026-12-28T05:01:30Z",
           "value": 42.0
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 48.0
         }
       ],
       "code.files": [
@@ -1086,6 +1240,10 @@
         },
         {
           "ts": "2026-12-28T05:01:30Z",
+          "value": 34.0
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
           "value": 34.0
         }
       ],
@@ -1101,6 +1259,10 @@
         {
           "ts": "2026-12-28T05:01:30Z",
           "value": 10128.0
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 10140.0
         }
       ],
       "code.unsafe_blocks": [
@@ -1114,6 +1276,10 @@
         },
         {
           "ts": "2026-12-28T05:01:30Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
           "value": 1.0
         }
       ],
@@ -1129,6 +1295,10 @@
         {
           "ts": "2026-12-28T05:01:30Z",
           "value": 385.0
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 385.0
         }
       ],
       "graph.deps_direct": [
@@ -1142,6 +1312,10 @@
         },
         {
           "ts": "2026-12-28T05:01:30Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
           "value": 0.0
         }
       ],
@@ -1157,6 +1331,10 @@
         {
           "ts": "2026-12-28T05:01:30Z",
           "value": 12.0
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 11.0
         }
       ],
       "graph.lock_packages": [
@@ -1171,6 +1349,10 @@
         {
           "ts": "2026-12-28T05:01:30Z",
           "value": 262.0
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 235.0
         }
       ],
       "progress.fixme": [
@@ -1184,6 +1366,10 @@
         },
         {
           "ts": "2026-12-28T05:01:30Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
           "value": 0.0
         }
       ],
@@ -1199,6 +1385,10 @@
         {
           "ts": "2026-12-28T05:01:30Z",
           "value": 2.0
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 2.0
         }
       ],
       "progress.todo": [
@@ -1212,6 +1402,10 @@
         },
         {
           "ts": "2026-12-28T05:01:30Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
           "value": 0.0
         }
       ],
@@ -1243,6 +1437,10 @@
         {
           "ts": "2026-12-28T05:01:30Z",
           "value": 10.0
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.0
         }
       ],
       "security.secrets_found": [
@@ -1257,6 +1455,10 @@
         {
           "ts": "2026-12-28T05:01:30Z",
           "value": 0.0
+        },
+        {
+          "ts": "2026-12-29T05:01:24Z",
+          "value": 0.0
         }
       ]
     },
@@ -1266,28 +1468,42 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/aperture-vault/actions",
         "unit": "ratio",
-        "value": 0.354
+        "value": 0.347
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/aperture-vault/actions",
         "unit": "count",
-        "value": 48
+        "value": 49
       },
       {
         "label": "measured",
         "name": "security.advisories.open",
-        "source": "cargo audit",
+        "source": "cargo audit (aperture-vault)",
         "unit": "count",
         "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "security.vulns",
+        "source": "cargo audit (aperture-vault)",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "security.warnings",
+        "source": "cargo audit (aperture-vault)",
+        "unit": "count",
+        "value": 1
       },
       {
         "label": "measured",
         "name": "code.lines",
         "source": "source scan + Cargo.toml",
         "unit": "count",
-        "value": 10140
+        "value": 10157
       },
       {
         "label": "measured",
@@ -1322,7 +1538,7 @@
         "name": "graph.lock_packages",
         "source": "Cargo.lock",
         "unit": "count",
-        "value": 235
+        "value": 236
       },
       {
         "label": "measured",
@@ -1624,6 +1840,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-29T05:01:24Z",
+  "updated_at": "2026-12-30T05:03:25Z",
   "ver": 1
 }
