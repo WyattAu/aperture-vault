@@ -58,6 +58,7 @@ dependencies = [
  "tempfile",
  "thiserror",
  "tokenkit",
+ "units-kit",
 ]
 
 [[package]]
@@ -78,6 +79,7 @@ dependencies = [
  "serde",
  "tempfile",
  "thiserror",
+ "units-kit",
 ]
 
 [[package]]
@@ -94,6 +96,7 @@ dependencies = [
  "tempfile",
  "thiserror",
  "thumbhash",
+ "units-kit",
 ]
 
 [[package]]
@@ -127,6 +130,7 @@ dependencies = [
  "thiserror",
  "tokio",
  "tower",
+ "units-kit",
  "zip",
 ]
 
@@ -1878,6 +1882,12 @@ name = "unicode-ident"
 version = "1.0.27"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
+
+[[package]]
+name = "units-kit"
+version = "0.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "1fd09977bf8681f7d31791eb30f836dcbaf962f976dcedbe735f6d298dfe728d"
 
 [[package]]
 name = "untrusted"

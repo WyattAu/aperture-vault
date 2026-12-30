@@ -7,13 +7,14 @@
 use aperture_cas::hash_bytes;
 use std::io::Read;
 use std::time::Instant;
+use units::limits;
 
 fn main() {
     let dir = std::env::temp_dir().join("aperture-ingest-profile");
     let _ = std::fs::remove_dir_all(&dir);
     std::fs::create_dir_all(&dir).unwrap();
     let path = dir.join("blob.bin");
-    let data = vec![0x5Au8; 100 * 1024 * 1024];
+    let data = vec![0x5Au8; 100 * limits::MIB];
     std::fs::write(&path, &data).unwrap();
 
     // Cold-ish read from disk.

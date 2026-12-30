@@ -8,6 +8,7 @@
 
 use crate::AuthError;
 use std::collections::BTreeMap;
+use units::time;
 
 /// The issued-session registry, backed by a JSON file.
 pub struct SessionStore {
@@ -178,6 +179,9 @@ fn unix_now() -> i64 {
 /// in one place because the day it stops matching `Auth::new`'s default,
 /// the created column drifts — the comment exists so the drift is caught
 /// by a human who reads either constant.
-pub(crate) const DEFAULT_TTL_SECS: i64 = 60 * 60 * 24 * 30;
+// units-kit spells SECS_PER_DAY as u64; the registry domain is i64
+// (expires_at/unix_now are i64). 30 days of seconds cannot wrap i64.
+#[allow(clippy::cast_possible_wrap)]
+pub(crate) const DEFAULT_TTL_SECS: i64 = time::SECS_PER_DAY as i64 * 30;
 
 use std::path::Path;

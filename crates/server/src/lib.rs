@@ -18,6 +18,7 @@ use aperture_index::Index;
 use axum::response::IntoResponse as _;
 use std::path::Path;
 use std::sync::Arc;
+use units::{limits, time};
 
 pub mod immich;
 pub mod zip;
@@ -76,8 +77,17 @@ impl AppState {
         };
         let session_store = aperture_auth::SessionStore::open(&vault_root.join("sessions.json"))
             .map_err(|e| format!("sessions: {e}"))?;
-        let auth = Auth::new(&secret, 86_400 * 30, 86_400 * 365, session_store)
-            .map_err(|e| format!("auth: {e}"))?;
+        // units-kit spells SECS_PER_DAY as u64; Auth::new's TTL domain is
+        // i64 (unix_now() returns i64). 30/365 days of seconds cannot
+        // wrap i64.
+        #[allow(clippy::cast_possible_wrap)]
+        let auth = Auth::new(
+            &secret,
+            time::SECS_PER_DAY as i64 * 30,
+            time::SECS_PER_DAY as i64 * 365,
+            session_store,
+        )
+        .map_err(|e| format!("auth: {e}"))?;
         Ok(Self {
             store: Arc::new(store),
             index: Arc::new(std::sync::Mutex::new(index)),
@@ -246,7 +256,7 @@ async fn upload_dispatch(
 
 /// An upper bound on a single upload: 4 GiB, generous for a photo vault and
 /// a deliberate refusal to let a client stream forever.
-const MAX_UPLOAD_BYTES: usize = 4 * 1024 * 1024 * 1024;
+const MAX_UPLOAD_BYTES: usize = 4 * limits::GIB;
 
 async fn upload(
     axum::extract::State(state): axum::extract::State<AppState>,

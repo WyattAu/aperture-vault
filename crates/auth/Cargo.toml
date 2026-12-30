@@ -16,6 +16,7 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 thiserror = "2"
 chrono = { version = "0.4", default-features = false, features = ["clock", "serde"] }
+units-kit = "0.2" # estate unit constants
 
 [dev-dependencies]
 tempfile = "3"

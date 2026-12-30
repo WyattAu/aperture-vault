@@ -19,6 +19,7 @@ dsp-spectral = { version = "0.1", path = "../../../dsp-spectral" }
 aperture-probe = { version = "0.1", path = "../probe" }
 aperture-index = { version = "0.1", path = "../index" }
 thiserror = "2"
+units-kit = "0.2" # estate unit constants
 
 [dev-dependencies]
 base64 = "0.23"

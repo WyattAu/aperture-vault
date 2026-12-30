@@ -18,6 +18,7 @@
 //! CAS's deduplication instead of re-implementing it.
 
 use rusqlite::Connection;
+use units::time;
 
 /// The asset columns every read selects, in the order [`read_asset`]
 /// consumes them. One list, one mapper: adding a column is editing this
@@ -84,8 +85,8 @@ fn timestamp_now() -> String {
         .unwrap_or_default();
     // Days since epoch -> civil date, Howard Hinnant's algorithm; the leap
     // handling is the well-known one, no external time dependency.
-    let days = now.as_secs() / 86_400;
-    let secs_of_day = now.as_secs() % 86_400;
+    let days = now.as_secs() / time::SECS_PER_DAY;
+    let secs_of_day = now.as_secs() % time::SECS_PER_DAY;
     let z = i64::try_from(days).unwrap_or(0) + 719_468;
     let era = z.div_euclid(146_097);
     let doe = z.rem_euclid(146_097);

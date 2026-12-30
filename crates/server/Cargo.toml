@@ -24,6 +24,7 @@ thiserror = "2"
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "signal"] }
 tower = { version = "0.5", features = ["util"] }
 http-body-util = "0.1"
+units-kit = "0.2" # estate unit constants
 
 [dev-dependencies]
 zip = { version = "9", default-features = false, features = ["deflate"] }

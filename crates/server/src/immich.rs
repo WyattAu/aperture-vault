@@ -10,6 +10,7 @@ use axum::response::{IntoResponse, Response};
 use chrono::Datelike as _;
 use serde_json::json;
 use std::sync::Arc;
+use units::limits;
 
 type ApiResult = Result<Response, ApiError>;
 
@@ -1361,7 +1362,7 @@ pub async fn download_archive(
             params.get("key").map(String::as_str),
         )?;
     }
-    const MAX_ARCHIVE_BYTES: usize = 2 * 1024 * 1024 * 1024;
+    const MAX_ARCHIVE_BYTES: usize = 2 * limits::GIB;
     let index = state.index.lock().map_err(|_| ApiError::Internal)?;
     let mut zip = crate::zip::ZipArchive::new();
     let mut names_used: std::collections::HashSet<String> = std::collections::HashSet::new();

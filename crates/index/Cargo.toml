@@ -13,6 +13,7 @@ categories = ["database-implementations"]
 rusqlite = { version = "0.44", features = ["bundled"] }
 serde = { version = "1", features = ["derive"] }
 thiserror = "2"
+units-kit = "0.2" # estate unit constants
 
 [dev-dependencies]
 tempfile = "3"
